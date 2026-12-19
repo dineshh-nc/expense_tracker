@@ -89,7 +89,7 @@ Dates can be `YYYY-MM-DD`, `DD-MM-YYYY` or `DD/MM/YYYY`. Rows with a bad date or
 
 - CSV import supports one simple layout so far; bank-specific statement formats still need parsers.
 - Categories are shared by all users.
-- Planned: Docker setup, deployment, budgets and recurring payments.
+- Planned: Budgets and recurring payments.
 
 ## Live demo
 
